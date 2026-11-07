@@ -10,7 +10,7 @@ const props = withDefaults(
   }>(),
   {
     modelValue: () => [],
-    maxImages: 50,
+    maxImages: 10,
     error: undefined,
   }
 )

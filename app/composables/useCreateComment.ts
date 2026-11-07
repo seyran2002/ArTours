@@ -17,7 +17,7 @@ export interface CommentFormErrors {
   images?: string
 }
 
-const MAX_IMAGES = 50
+const MAX_IMAGES = 10
 
 export function useCreateComment() {
   const api = useApiClient()
