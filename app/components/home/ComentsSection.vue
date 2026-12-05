@@ -73,11 +73,71 @@ function scrollToSlide(index: number) {
   el.scrollTo({ left: targetCard.offsetLeft - el.offsetLeft, behavior: 'smooth' })
 }
 
+// ─── Autoplay ─────────────────────────────────────────────────────────────────
+const AUTOPLAY_INTERVAL = 4500
+const isCarouselHovered = ref(false)
+let autoplayTimer: ReturnType<typeof setInterval> | null = null
+
+function getAutoplayStep() {
+  const el = carouselRef.value
+  if (!el) return 0
+  const card = el.firstElementChild as HTMLElement | null
+  if (!card) return el.clientWidth
+  const gap = parseFloat(getComputedStyle(el).columnGap || '0') || 0
+  return card.clientWidth + gap
+}
+
+function advanceAutoplay() {
+  const el = carouselRef.value
+  if (!el) return
+
+  const maxScrollLeft = el.scrollWidth - el.clientWidth
+  if (maxScrollLeft <= 10) return
+
+  if (el.scrollLeft >= maxScrollLeft - 10) {
+    el.scrollTo({ left: 0, behavior: 'smooth' })
+    return
+  }
+
+  el.scrollBy({ left: getAutoplayStep(), behavior: 'smooth' })
+}
+
+function stopAutoplay() {
+  if (autoplayTimer !== null) {
+    clearInterval(autoplayTimer)
+    autoplayTimer = null
+  }
+}
+
+function startAutoplay() {
+  stopAutoplay()
+  if (!import.meta.client || isExpandedView.value || isCarouselHovered.value) return
+  if (comments.value.length <= 1) return
+
+  const el = carouselRef.value
+  if (!el || el.scrollWidth <= el.clientWidth + 10) return
+
+  autoplayTimer = setInterval(advanceAutoplay, AUTOPLAY_INTERVAL)
+}
+
+function pauseAutoplayOnHover() {
+  isCarouselHovered.value = true
+  stopAutoplay()
+}
+
+function resumeAutoplayAfterHover() {
+  isCarouselHovered.value = false
+  startAutoplay()
+}
+
 function toggleExpandView() {
   isExpandedView.value = !isExpandedView.value
-  if (!isExpandedView.value) {
+  if (isExpandedView.value) {
+    stopAutoplay()
+  } else {
     nextTick(() => {
       updateScrollState()
+      startAutoplay()
     })
   }
 }
@@ -87,11 +147,13 @@ onMounted(async () => {
   await fetchComments()
   nextTick(() => {
     updateScrollState()
+    startAutoplay()
   })
   window.addEventListener('resize', updateScrollState)
 })
 
 onUnmounted(() => {
+  stopAutoplay()
   if (import.meta.client) {
     window.removeEventListener('resize', updateScrollState)
   }
@@ -227,7 +289,12 @@ onUnmounted(() => {
     <!-- ─── 4. TESTIMONIALS DISPLAY (CAROUSEL / EXPANDED GRID) ────────────────── -->
     <div v-else class="space-y-8">
       <!-- Carousel Mode -->
-      <div v-show="!isExpandedView" class="relative">
+      <div
+        v-show="!isExpandedView"
+        class="relative"
+        @mouseenter="pauseAutoplayOnHover"
+        @mouseleave="resumeAutoplayAfterHover"
+      >
         <!-- Floating Navigation Controls for Large Screens -->
         <div class="hidden sm:flex items-center justify-end gap-2.5 mb-4 px-2">
           <button
