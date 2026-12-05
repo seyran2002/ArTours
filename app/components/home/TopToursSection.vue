@@ -2,7 +2,6 @@
 import type { Tour } from '~/types/tour'
 import BaseButton from '~/components/ui/BaseButton.vue'
 import BaseIcon from '~/components/ui/BaseIcon.vue'
-import BaseBadge from '~/components/ui/BaseBadge.vue'
 import { useLocalePath } from '#imports'
 
 defineProps<{
@@ -18,16 +17,6 @@ const localePath = useLocalePath()
     <!-- Section Header -->
     <div class="flex flex-col md:flex-row md:items-end md:justify-between mb-6 md:mb-10 gap-6 relative">
       <div class="text-left max-w-2xl space-y-4">
-        <BaseBadge 
-          variant="primary" 
-          size="sm" 
-          pulse 
-          pulse-color="secondary" 
-          class="tracking-[0.2em] text-primary uppercase font-bold"
-        >
-          {{ $t('home.topTours.badge') }}
-        </BaseBadge>
-        
         <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-zinc-900 tracking-tight font-serif leading-tight">
           {{ $t('home.topTours.title1') }} <span class="text-primary">{{ $t('home.topTours.title2') }}</span>
         </h2>

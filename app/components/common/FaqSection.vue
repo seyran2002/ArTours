@@ -29,15 +29,6 @@ function toggle(i: number) {
     <div class="max-w-[1440px] mx-auto px-6 lg:px-8">
       <!-- Header -->
       <div class="text-center mb-12 space-y-4">
-        <BaseBadge 
-          variant="primary" 
-          size="sm" 
-          pulse 
-          pulse-color="secondary" 
-          class="tracking-[0.2em] text-primary uppercase font-bold"
-        >
-          {{ $t('faq.badge') }}
-        </BaseBadge>
         <h2 id="faq-heading" class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-zinc-900 tracking-tight font-serif leading-tight">
           {{ $t('faq.title1') }}
           <span class="text-primary"> {{ $t('faq.title2') }}</span>

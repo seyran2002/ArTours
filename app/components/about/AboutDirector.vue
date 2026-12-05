@@ -1,25 +1,8 @@
-<script setup lang="ts">
-import BaseBadge from '~/components/ui/BaseBadge.vue'
-</script>
-
 <template>
   <section class="max-w-[1440px] mx-auto px-6 lg:px-8 py-8 md:py-12 relative bg-white">
     <div class="grid md:grid-cols-12 gap-8 md:gap-12 lg:gap-16 items-center">
       <!-- Left Column: Biography & Message (Col 8) -->
       <div class="md:col-span-8 space-y-6">
-        <!-- Badge -->
-        <div class="inline-flex">
-          <BaseBadge 
-            variant="primary" 
-            size="sm" 
-            pulse
-            pulse-color="secondary"
-            class="tracking-[0.2em] text-primary uppercase font-bold"
-          >
-            {{ $t('about.director.badge') }}
-          </BaseBadge>
-        </div>
-
         <!-- Title -->
         <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-zinc-900 tracking-tight font-serif leading-tight">
           {{ $t('about.director.title1') }} <span class="text-primary">{{ $t('about.director.title2') }}</span>

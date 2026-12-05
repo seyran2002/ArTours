@@ -2,7 +2,6 @@
 import { computed } from 'vue'
 import { useI18n } from '#imports'
 import type { Location } from '~/types/location'
-import BaseBadge from '~/components/ui/BaseBadge.vue'
 import BaseIcon from '~/components/ui/BaseIcon.vue'
 
 const props = defineProps<{
@@ -30,15 +29,6 @@ const parsedEntranceFees = computed(() => {
   <div class="bg-white border border-zinc-200/60 rounded-3xl p-6 sm:p-8 shadow-sm space-y-6">
     <!-- Header: Title and Route Badges -->
     <div class="space-y-3">
-      <div class="flex flex-wrap gap-2">
-        <BaseBadge
-          v-for="tag in location.tags"
-          :key="tag.id"
-          class="bg-primary/10 text-primary border-none text-xs font-semibold px-3 py-1 rounded-full"
-        >
-          {{ tag[`${locale}Name`] }}
-        </BaseBadge>
-      </div>
       
       <h1 class="text-2xl sm:text-3xl font-extrabold text-zinc-900 tracking-tight leading-tight">
         {{ location[`${locale}Title`] }}

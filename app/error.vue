@@ -4,7 +4,6 @@ import AppHeader from '~/components/AppHeader.vue'
 import AppFooter from '~/components/AppFooter.vue'
 import BaseIcon from '~/components/ui/BaseIcon.vue'
 import BaseButton from '~/components/ui/BaseButton.vue'
-import BaseBadge from '~/components/ui/BaseBadge.vue'
 import BaseLink from '~/components/ui/BaseLink.vue'
 
 interface NuxtError {
@@ -21,7 +20,7 @@ const props = defineProps<{
 }>()
 
 const { locale, t } = useI18n()
-const localePath = useLocalePath()
+  const localePath = useLocalePath()
 
 const is404 = computed(() => !props.error?.statusCode || props.error.statusCode === 404)
 
@@ -86,20 +85,6 @@ const handleNavigate = (path: string) => {
               class="h-24 sm:h-28 md:h-32 w-auto object-contain mx-auto"
             />
           </NuxtLink>
-
-          <!-- BaseBadge Component -->
-          <BaseBadge 
-            variant="secondary" 
-            size="sm" 
-            pulse 
-            pulse-color="secondary" 
-            class="mb-3 tracking-wider uppercase font-bold"
-          >
-            <template #prefix>
-              <BaseIcon name="tours" size="xs" custom-class="text-secondary" />
-            </template>
-            {{ t('error404.badge') }}
-          </BaseBadge>
 
           <!-- 404 Status Indicator -->
           <div class="inline-block px-3 py-1 rounded-full bg-zinc-100 border border-zinc-200/70 text-zinc-500 text-xs font-bold tracking-widest uppercase">

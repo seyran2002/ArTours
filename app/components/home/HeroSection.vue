@@ -107,24 +107,15 @@ useHead({
     <div class="absolute inset-x-0 top-0 h-48 z-[1] bg-gradient-to-b from-white/95 via-white/50 to-transparent pointer-events-none" />
 
     <!-- ── Hero Content ── -->
-    <div class="relative z-10 w-full max-w-4xl lg:max-w-5xl mx-auto px-4 sm:px-6 text-center hero-content">
-
-      <!-- Badge -->
-      <div class="hidden min-[380px]:inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/10 backdrop-blur-sm border border-white/15 mb-6 sm:mb-8">
-        <span class="w-1.5 h-1.5 rounded-full bg-secondary animate-pulse" />
-        <span class="text-[11px] font-bold uppercase tracking-[0.18em] text-white/90">
-          {{ $t('home.hero.exploreArmenia') }}
-        </span>
-      </div>
-
+    <div class="relative z-10 w-full max-w-4xl lg:max-w-6xl  mx-auto px-4 sm:px-6 text-center hero-content">
       <!-- Title -->
       <h1 
-        class="text-3xl min-[380px]:text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-extrabold text-white tracking-tight leading-[1.12] mb-5 sm:mb-6 break-words"
+        class="text-3xl min-[380px]:text-4xl sm:text-5xl lg:text-6xl font-extrabold text-white tracking-tight leading-[1.12] mb-5 sm:mb-6 break-words"
         v-html="formattedTitle"
       />
 
       <!-- Subtitle -->
-      <p class="text-sm sm:text-base md:text-lg lg:text-xl text-white/80 font-medium leading-relaxed max-w-2xl lg:max-w-3xl mx-auto mb-8 sm:mb-10">
+      <p class="text-sm sm:text-base text-white/80 font-medium leading-relaxed max-w-2xl lg:max-w-3xl mx-auto mb-8 sm:mb-10">
         {{ $t('home.hero.subtitle') }}
       </p>
 
@@ -152,7 +143,7 @@ useHead({
     </div>
 
     <!-- ── Scroll Indicator ── -->
-    <div class="absolute bottom-32 md:bottom-8 left-1/2 -translate-x-1/2 z-10 hidden min-[380px]:flex flex-col items-center gap-2 opacity-60">
+    <div class="absolute bottom-24 md:bottom-8 left-1/2 -translate-x-1/2 z-10 hidden min-[380px]:flex flex-col items-center gap-2 opacity-60">
       <span class="text-[9px] font-bold uppercase tracking-[0.2em] text-white/60">Scroll</span>
       <div class="w-5 h-8 rounded-full border-2 border-white/30 flex items-start justify-center p-1">
         <span class="w-1 h-2 rounded-full bg-white/80 animate-bounce" />

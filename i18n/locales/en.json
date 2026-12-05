@@ -12,14 +12,13 @@
   "home": {
     "exploreAllJourneys": "Explore All Journeys",
     "hero": {
-      "title": "Discover the soul of Armenia with ArTours",
-      "subtitle": "Bespoke itineraries, breathtaking mountain views, and flavors you will remember forever. Choose your perfect journey right now.",
+      "title": "Armenia Beyond the Brochures: Exclusive Journeys by ArTours",
+      "subtitle": "Experience Armenia from the inside: from breathtaking mountain landscapes to culinary masterpieces. Feel the warmth of genuine hospitality and find the journey that's perfect for you.",
       "searchPlaceholder": "Where do you want to go?",
       "search": "Search",
       "searching": "Searching...",
       "destinations": "Destinations",
       "travelers": "Travelers",
-      "exploreArmenia": "Explore Armenia",
       "noResults": "No results found for your search",
       "years": "Experience",
       "tour": "Tour",
@@ -59,9 +58,9 @@
     },
     "comments": {
       "badge": "Traveler Voices",
-      "titlePart1": "What Our",
-      "titlePart2": "Travelers Say",
-      "description": "These are real stories from real travelers who have explored Armenia with us. Their words reflect the heart of our journeys.",
+      "titlePart1": "Impressions Of Our",
+      "titlePart2": "Guests",
+      "description": "Real stories of travelers who discovered Armenia with ArTours. Sincere emotions and firsthand impressions.",
       "viewAll": "View all reviews ({count})",
       "collapse": "Collapse to carousel",
       "previous": "Previous review",
@@ -81,7 +80,7 @@
       "modal": {
         "openButton": "Share your experience",
         "title": "Share Your Experience",
-        "subtitle": "Traveler Review",
+        "subtitle": "Guest reviews",
         "close": "Close modal",
         "errorTitle": "Submission failed",
         "error": "Something went wrong. Please try again.",

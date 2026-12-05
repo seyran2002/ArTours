@@ -174,7 +174,7 @@ onUnmounted(() => {
         <BaseInput
           v-model="query"
           :placeholder="$t('home.hero.searchPlaceholder')"
-          size="lg"
+          size="md"
           aria-label="Search destinations"
           class="flex-1 text-zinc-800 placeholder-zinc-400"
           @focus="isOpen = true; nextTick(updateMaxHeight)"

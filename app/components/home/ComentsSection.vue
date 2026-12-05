@@ -1,6 +1,5 @@
 <script setup lang="ts">
 import { ref, computed, onMounted, onUnmounted, nextTick } from 'vue'
-import BaseBadge from '~/components/ui/BaseBadge.vue'
 import BaseIcon from '~/components/ui/BaseIcon.vue'
 import CommentCard from '~/components/home/CommentCard.vue'
 import CommentImageLightbox from '~/components/home/CommentImageLightbox.vue'
@@ -612,16 +611,6 @@ onUnmounted(() => {
 
     <!-- Section Header -->
     <div class="text-center max-w-2xl mx-auto space-y-4 mb-10 sm:mb-12">
-      <BaseBadge 
-        variant="primary" 
-        size="sm" 
-        pulse 
-        pulse-color="secondary" 
-        class="tracking-[0.2em] text-primary uppercase font-bold"
-      >
-        {{ t('home.comments.badge') }}
-      </BaseBadge>
-      
       <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-zinc-900 tracking-tight font-serif leading-tight">
         {{ t('home.comments.titlePart1') }} <span class="text-primary">{{ t('home.comments.titlePart2') }}</span>
       </h2>

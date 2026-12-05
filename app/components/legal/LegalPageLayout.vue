@@ -1,7 +1,6 @@
 <script setup lang="ts">
 import { ref, onMounted, onUnmounted } from 'vue'
 import { useLocalePath } from '#imports'
-import BaseBadge from '~/components/ui/BaseBadge.vue'
 import BaseIcon from '~/components/ui/BaseIcon.vue'
 import BaseButton from '~/components/ui/BaseButton.vue'
 
@@ -139,16 +138,6 @@ onUnmounted(() => {
 
       <!-- Header Section -->
       <div class="mb-10 lg:mb-14 space-y-4 max-w-3xl">
-        <BaseBadge
-          variant="primary"
-          size="sm"
-          pulse
-          pulse-color="secondary"
-          class="tracking-[0.2em] text-primary uppercase font-bold"
-        >
-          {{ badge }}
-        </BaseBadge>
-
         <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-zinc-900 tracking-tight font-serif leading-tight">
           {{ title }}
         </h1>
