@@ -161,7 +161,7 @@ onUnmounted(() => {
 </script>
 
 <template>
-  <section class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 relative overflow-hidden py-12 sm:py-16">
+  <section class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 relative overflow-hidden py-8 sm:py-12">
     <!-- Ambient Backdrop Light (Soft warm gold glow for comments section) -->
     <div class="absolute inset-0 overflow-hidden pointer-events-none -z-10" aria-hidden="true">
       <div class="absolute top-[15%] right-[5%] w-[380px] h-[380px] bg-secondary/15 rounded-full blur-[130px]" />

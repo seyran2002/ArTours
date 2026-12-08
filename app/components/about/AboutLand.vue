@@ -80,7 +80,7 @@ const culturalHighlights = computed(() => [
 </script>
 
 <template>
-  <section class="max-w-[1440px] mx-auto px-6 lg:px-8 py-8 md:py-12 relative overflow-hidden bg-white">
+  <section class="max-w-[1440px] mx-auto px-6 lg:px-8 pt-8 md:pt-12 relative overflow-hidden bg-white">
     <!-- Ambient top glow for visual atmosphere -->
     <div class="absolute -top-40 left-1/4 w-96 h-96 rounded-full bg-teal-50/40 blur-3xl pointer-events-none" />
     <div class="absolute -top-40 right-1/4 w-96 h-96 rounded-full bg-amber-50/30 blur-3xl pointer-events-none" />
@@ -148,7 +148,7 @@ const culturalHighlights = computed(() => [
 
           <!-- Bottom Action Row with Slide Animation -->
           <div class="relative z-10 mt-8 pt-4 border-t border-white/10 flex items-center justify-between text-xs font-bold text-white/80 group-hover:text-white transition-colors duration-300">
-            <span>Explore routes</span>
+            <span>{{ t('about.exploreTours') }}</span>
             <span class="flex items-center gap-1">
               <BaseIcon 
                 name="arrow-right" 

@@ -3,7 +3,7 @@ import { useApiClient } from '~/services/api'
 
 export interface CommentFormState {
   name: string
-  surname: string
+  surname?: string
   rating: number
   originalText: string
   images: File[]
@@ -56,11 +56,6 @@ export function useCreateComment() {
       valid = false
     }
 
-    if (!form.surname.trim()) {
-      errors.surname = t('home.comments.modal.validation.surname')
-      valid = false
-    }
-
     if (!form.rating || form.rating < 1) {
       errors.rating = t('home.comments.modal.validation.rating')
       valid = false
@@ -91,7 +86,12 @@ export function useCreateComment() {
     try {
       const formData = new FormData()
       formData.append('name', form.name.trim())
-      formData.append('surname', form.surname.trim())
+
+      const surname = form.surname?.trim()
+      if (surname) {
+        formData.append('surname', surname)
+      }
+
       formData.append('rating', String(form.rating))
       formData.append('originalText', form.originalText.trim())
 

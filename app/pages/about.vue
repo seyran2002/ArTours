@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import AboutHero from '~/components/about/AboutHero.vue'
+import AboutDirector from '~/components/about/AboutDirector.vue'
 import { usePageSeo } from '~/composables/usePageSeo'
 
 // Full multilingual SEO: title, description, OG/Twitter, canonical, hreflang,
@@ -21,12 +21,12 @@ usePageSeo({
   <div class="bg-white">
     <!-- Main wrapper containing all section containers -->
     <div class="space-y-6 sm:space-y-8 lg:space-y-12">
-      
-      <!-- 1. Hero Section (Includes Stats) -->
-      <AboutHero />
 
       <!-- 1b. Director Profile Section -->
-      <LazyAboutDirector />
+      <AboutDirector />
+
+      <!-- 1. Hero Section (Includes Stats) -->
+      <LazyAboutHero />
 
       <!-- 2. Armenia Culture Section -->
       <LazyAboutLand />

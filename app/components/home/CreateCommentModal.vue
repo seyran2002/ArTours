@@ -175,13 +175,9 @@ watch(
                     class="block text-xs font-semibold text-zinc-500 uppercase tracking-wider"
                   >
                     {{ t('home.comments.modal.form.surname') }}
-                    <span class="text-red-400 ml-0.5">*</span>
                   </label>
                   <div
-                    :class="[
-                      'flex items-center gap-2 px-4 py-3 rounded-2xl border bg-zinc-50 transition-all duration-200 focus-within:bg-white focus-within:shadow-sm',
-                      errors.surname ? 'border-red-300 focus-within:border-red-400' : 'border-zinc-200 focus-within:border-primary/40',
-                    ]"
+                    class="flex items-center gap-2 px-4 py-3 rounded-2xl border border-zinc-200 bg-zinc-50 transition-all duration-200 focus-within:bg-white focus-within:shadow-sm focus-within:border-primary/40"
                   >
                     <BaseIcon name="user" size="sm" class="text-zinc-400 shrink-0" />
                     <input
@@ -193,10 +189,6 @@ watch(
                       class="flex-1 text-sm font-medium text-zinc-800 bg-transparent outline-none placeholder:text-zinc-400 placeholder:font-normal"
                     />
                   </div>
-                  <p v-if="errors.surname" class="text-xs text-red-500 flex items-center gap-1">
-                    <BaseIcon name="alert-circle" size="xs" class="shrink-0" />
-                    {{ errors.surname }}
-                  </p>
                 </div>
               </div>
 

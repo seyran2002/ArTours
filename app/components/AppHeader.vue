@@ -33,8 +33,7 @@ onUnmounted(() => {
 })
 
 const isTransparent = computed(() => ([
-  localePath('/'),
-  localePath('/about')
+  localePath('/')
 ].includes(route.path)) && !isScrolled.value)
 </script>
 

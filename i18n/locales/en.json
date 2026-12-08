@@ -155,13 +155,21 @@
     "details": "More Details",
     "showingCount": "Showing {current} of {total} destinations",
     "kmFromYerevan": " km from Yerevan",
-    "pricingFrom": "Pricing From"
+    "pricingFrom": "Pricing From",
+    "relatedToursBadge": "Related Tours",
+    "relatedToursTitle1": "Tours Featuring",
+    "relatedToursTitle2": "This Location",
+    "relatedToursDescription": "Discover curated journeys that include this destination in their itinerary.",
+    "relatedToursError": "Failed to load related tours",
+    "relatedToursRetry": "Try again",
+    "relatedToursPrev": "Previous tour",
+    "relatedToursNext": "Next tour"
   },
   "tours": {
     "headerBadge": "Our Catalog",
     "headerTitlePart1": "Curated",
     "headerTitlePart2": "Excursions",
-    "headerDescription": "Handcrafted itineraries designed by destination experts to provide genuine cultural connections and unforgettable travel experiences.",
+    "headerDescription": "Unique routes crafted by expert guides for authentic cultural discoveries and unforgettable experiences.",
     "searchPlaceholder": "Search tours by name...",
     "pricingFrom": "Pricing From",
     "for3People": "1-3 pax",
@@ -407,7 +415,7 @@
     "sendAnother": "Send another message"
   },
   "footer": {
-    "description": "ArTours crafts individual driving itineraries for those who want to experience a real, vibrant country. Every journey with us is a safe, comfortable, and heartfelt adventure, opening up the rich history, ancient culture, and breathtaking nature of Armenia to our guests.",
+    "description": "ArTours creates signature road trips for those who want to experience the real, living Armenia. Every journey with us is a safe and soulful adventure that introduces guests to our country's thousand-year history, rich culture, and unique nature.",
     "links": {
       "home": "Home",
       "about": "About Us",
@@ -423,7 +431,7 @@
       "location": "Location",
       "address": "Yerevan, Armenia"
     },
-    "copyright": "© 2026 ArTours Travel Agency. All rights reserved.",
+    "copyright": "2026 ArTours Travel Agency. All rights reserved.",
     "navigation": "Navigation",
     "social": "Social Links",
     "contactDetails": "Contact Details",
@@ -447,8 +455,9 @@
     },
     "director": {
       "badge": "Founder & Driver-Guide",
-      "title1": "A Message from",
-      "title2": "Our Director",
+      "title1": "Hi, I'm",
+      "title2": "Artur",
+      "subtitle": "Your personal guide to Armenia",
       "story": "Barev dzez and welcome! My name is Artur. I am a certified driver-guide, originally from Gyumri, and I have been living in Yerevan for many years. I truly love connecting with people, which is why I dedicated my life to tourism back in 2017. For me, every tour is not just a drive, but an opportunity to introduce my guests to the authentic Armenia—its rich history, ancient culture, picturesque nature, and genuine hospitality. My main goal is to make every traveler feel comfortable and safe, and to ensure they take home the warmest memories. I strive to create an atmosphere where each excursion is not only informative but also lighthearted, soulful, and filled with bright emotions. The greatest reward for me is when guests say, \"We will definitely come back to Armenia again.\" It is for the sake of these unforgettable impressions that I gladly welcome every traveler."
     },
     "land": {
@@ -460,7 +469,7 @@
         "history": {
           "title": "Ancient History & Culture",
           "subtitle": "Cradle of Civilization",
-          "desc": "Armenia is one of the world's oldest civilizations, home to the Areni-1 winery dating back 6,100 years. Explore ancient stone carvings and living history written in volcanic stone.",
+          "desc": "Armenia is one of the world's oldest civilizations, home to the 6,100-year-old Areni-1 winery. Discover ancient stone carvings and living history etched into volcanic stone.",
           "badge": "6,100+ Years of History"
         },
         "mountains": {
@@ -471,14 +480,14 @@
         },
         "sevan": {
           "title": "Lake Sevan & Blue Waters",
-          "subtitle": "The Blue Eye of Armenia",
-          "desc": "Suspended at 1,900 meters above sea level, Lake Sevan is a breathtaking high-altitude freshwater gem. Ringed by wind-swept mountains, its changing sapphire waters create a stunning alpine retreat.",
-          "badge": "1,900m Alpine Gem"
+          "subtitle": "THE BLUE PEARL OF ARMENIA",
+          "desc": "Situated at an altitude of 1,900 meters above sea level, Lake Sevan is a breathtaking freshwater gem. Surrounded by mountains and crisp breezes, it captivates with changing sapphire waters and creates the ideal setting for a nature getaway.",
+          "badge": "ALTITUDE 1,900 METERS"
         },
         "hiking": {
           "title": "Forests & Monastic Trails",
           "subtitle": "Pathways of the Soul",
-          "desc": "Hike through the lush, misty woods of Dilijan National Park—Armenia's Switzerland. Follow scenic trails along rushing rivers and hidden forest waterfalls.",
+          "desc": "Hike through the dense, misty woods of Dilijan National Park—Armenia's Switzerland. Follow scenic trails along rushing mountain rivers to hidden forest waterfalls and ancient monasteries.",
           "badge": "Dilijan & Wilderness"
         },
         "hospitality": {
@@ -500,30 +509,31 @@
       "localExpertGuides": "Local Expert Guides",
       "fiveStarExperiences": "5-Star Experiences",
       "personalizedService": "Personalized Service"
-    }
+    },
+    "exploreTours": "Explore routes"
   },
   "exploreOurTours": "Explore Our Tours",
   "faq": {
     "badge": "Help & Questions",
     "title1": "Frequently Asked",
     "title2": "Questions (FAQ)",
-    "description": "Everything you need to know about traveling in Armenia with ArTours (artours.am).",
+    "description": "Everything you need to know before traveling to Armenia with the official tour operator ArTours. We take care of every detail of your trip!",
     "items": [
       {
-        "q": "What are the best tours in Armenia and day trips from Yerevan?",
-        "a": "Top day tours from Yerevan include Garni Pagan Temple & Geghard Monastery, Lake Sevan & Dilijan National Park, Khor Virap Monastery with Mount Ararat views, and private tours to Tatev Cable Car."
+        "q": "Which tours in Armenia and excursions from Yerevan are the most popular?",
+        "a": "Our travelers most often choose:\n1. Garni and Geghard: An excursion to Armenia's only pagan temple and the iconic rock-carved monastery.\n2. Lake Sevan and Dilijan: A trip to the \"Blue Pearl\" of Armenia and the resort region known as \"Armenian Switzerland.\"\n3. Khor Virap and Tatev: Private tours to the monastery at the foot of majestic Mount Ararat and the breathtaking Tatev Gorge."
       },
       {
-        "q": "How to book a trip to a location from Yerevan?",
-        "a": "You can easily book your trip to any curated location online at ArTours (artours.am). Our professional driver meets you with a comfortable vehicle and provides direct transportation to any destination in Armenia."
+        "q": "How do I book an excursion or tour from Yerevan?",
+        "a": "1. Choose a route: Go to the \"Tours\" or \"Locations\" section and select the itinerary you are interested in.\n2. Submit a request: Click the \"Book\" button on the tour page, fill out a short form (specify the date and number of participants), or simply contact us via messengers.\n3. Confirmation: Our manager will contact you immediately, clarify all the details, answer your questions, and confirm your booking."
       },
       {
-        "q": "Why choose ArTours for tours and locations in Armenia?",
-        "a": "ArTours is an official tour brand in Armenia. We provide certified local driver-guides, comfortable AC vehicles, transparent pricing, and customizable private tour packages."
+        "q": "Why choose ArTours for tours in Armenia?",
+        "a": "ArTours is an official Armenian travel brand trusted by thousands of travelers. We organize your trips so all you have to think about is relaxing. Travelers choose us for:\n1. Unique routes: We create signature and private tours tailored to your interests and pace.\n2. Expert guidance: Our experienced English-speaking driver-guides don't just show you the sights—they immerse you in the country's history and culture.\n3. Comfort and safety: All trips are operated in modern, mechanically spotless vehicles.\n4. Fair pricing policy: We guarantee transparent, fixed prices with no hidden fees or surcharges."
       },
       {
-        "q": "What are the top things to do and places to visit in Armenia?",
-        "a": "Must-see highlights include Yerevan city sights, Garni, Geghard, Lake Sevan, Noravank Monastery, Wings of Tatev, Dilijan, Jermuk waterfalls, and Echmiadzin Mother Cathedral."
+        "q": "Which sights in Armenia should I visit first?",
+        "a": "To make it easier for you to plan day trips from Yerevan, we have grouped the country's top landmarks by direction:\n• Classic route: The ancient pagan Temple of Garni and the stunning rock-carved Geghard Monastery (UNESCO). The most popular excursion, located just an hour's drive from the capital.\n• High-altitude Lake Sevan and the lush green resort town of Dilijan — an ideal route to enjoy nature and crisp mountain air.\n• The ancient Khor Virap Monastery with the best view of Mount Ararat, wine tasting in the charming village of Areni, and the resort town of Jermuk, famous for its waterfalls and healing mineral springs.\n• The picturesque Noravank Monastery set among red cliffs and legendary Tatev, reached by the world's longest reversible cable car, \"Wings of Tatev.\""
       }
     ]
   },

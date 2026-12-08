@@ -1,5 +1,6 @@
 import { useApiClient } from './api'
 import type { Location } from '~/types/location'
+import type { Tour } from '~/types/tour'
 
 export function useLocationService() {
   const api = useApiClient()
@@ -11,6 +12,10 @@ export function useLocationService() {
 
     async getLocation(id: string): Promise<Location> {
       return api.get<Location>(`locations/${id}`)
+    },
+
+    async getLocationTours(id: string): Promise<Tour[]> {
+      return api.get<Tour[]>(`locations/${id}/tours`)
     },
 
     async getLocationsCount(): Promise<{ count: number }> {

@@ -3,6 +3,7 @@ import { computed, ref } from 'vue'
 import { useRoute, useHead, useSeoMeta, useI18n, useLocalePath, useRequestURL } from '#imports'
 import { useLocation } from '~/composables/useLocation'
 import LocationImageGallery from '~/components/locations/LocationImageGallery.vue'
+import ToursSection from '~/components/locations/ToursSection.vue'
 import { BookingType } from '~/types/booking'
 import { computePrice } from '~/composables/useBooking'
 
@@ -418,6 +419,9 @@ useHead(() => {
             </div>
           </div>
         </div>
+
+        <!-- Related Tours -->
+        <ToursSection :location-id="location.id" />
       </div>
     </div>
 
