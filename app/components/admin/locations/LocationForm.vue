@@ -549,7 +549,9 @@ watch(
               fromLng = data.lng;
               fromCity = data.city;
               fromMultilingual = data.multilingual;
-              autoFillTitlesIfEmpty();
+              if (data.placeId) {
+                autoFillTitlesIfEmpty()
+              }
             }"
           />
           <p v-if="errors.from" class="text-xs text-red-500 font-medium">{{ errors.from }}</p>
@@ -569,7 +571,9 @@ watch(
               toLng = data.lng;
               toCity = data.city;
               toMultilingual = data.multilingual;
-              autoFillTitlesIfEmpty();
+              if (data.placeId) {
+                autoFillTitlesIfEmpty()
+              }
             }"
           />
           <p v-if="errors.to" class="text-xs text-red-500 font-medium">{{ errors.to }}</p>
