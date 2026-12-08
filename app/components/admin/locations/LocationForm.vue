@@ -93,32 +93,6 @@ const toggleTag = (tagId: string) => {
   }
 }
 
-// ── Auto-fill title fields from multilingual place name ────────────────────
-// When both FROM and TO places are selected, suggest route titles in each
-// language (e.g. "Yerevan – Dilijan") only for fields the user hasn't filled.
-const autoFillTitlesIfEmpty = () => {
-  const langs: Array<'en' | 'ru' | 'hy'> = ['en', 'ru', 'hy']
-  const titleRefs: Record<'en' | 'ru' | 'hy', typeof enTitle> = {
-    en: enTitle,
-    ru: ruTitle,
-    hy: hyTitle,
-  }
-
-  langs.forEach((lang) => {
-    // Only suggest when the title field is currently empty
-    if (titleRefs[lang].value.trim() !== '') return
-
-    const fromName = fromMultilingual.value?.name[lang] || fromAddressText.value || ''
-    const toName   = toMultilingual.value?.name[lang]   || toAddressText.value   || ''
-
-    if (fromName && toName) {
-      titleRefs[lang].value = `${fromName} – ${toName}`
-    } else if (fromName || toName) {
-      titleRefs[lang].value = fromName || toName
-    }
-  })
-}
-
 // Entrance fees logic
 const addEntranceFee = () => {
   entranceFees.value.push({ enName: '', ruName: '', hyName: '', fee: 0 })
@@ -549,9 +523,6 @@ watch(
               fromLng = data.lng;
               fromCity = data.city;
               fromMultilingual = data.multilingual;
-              if (data.placeId) {
-                autoFillTitlesIfEmpty()
-              }
             }"
           />
           <p v-if="errors.from" class="text-xs text-red-500 font-medium">{{ errors.from }}</p>
@@ -571,9 +542,6 @@ watch(
               toLng = data.lng;
               toCity = data.city;
               toMultilingual = data.multilingual;
-              if (data.placeId) {
-                autoFillTitlesIfEmpty()
-              }
             }"
           />
           <p v-if="errors.to" class="text-xs text-red-500 font-medium">{{ errors.to }}</p>
