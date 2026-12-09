@@ -6,6 +6,7 @@ import type { SearchResult } from '~/types/search'
 
 const router = useRouter()
 const { locale } = useI18n()
+const localePath = useLocalePath()
 
 // Retrieve search state and methods from the composable
 const { query, results, loading, loadMore } = useSearch({ limit: 10 })
@@ -59,7 +60,7 @@ const selectItem = (item: SearchResult) => {
   focusedIndex.value = -1
   
   // Navigate to the dynamic detail page: /type/id/slug
-  router.push(`/${item.type}/${item.id}/${item.slug}`)
+  router.push(localePath(`/${item.type}/${item.id}/${item.slug}`))
 }
 
 // Global search submit handler
@@ -71,7 +72,7 @@ const onSearchSubmit = () => {
     if (query.value.trim()) {
       isOpen.value = false
       router.push({
-        path: '/tours',
+        path: localePath('/tours'),
         query: { q: query.value.trim() }
       })
     }
